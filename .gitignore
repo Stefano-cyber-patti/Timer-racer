@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+.expo/
+*.log
+
+# Build outputs
+dist/
+build/
+*.aab
+*.apk
+*.ipa
+
+# Environment
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Misc
+*.bak
+tmp/
+
+# Cache
+frontend/.metro-cache/
+.emergent/
+frontend/.expo/
+*.log
