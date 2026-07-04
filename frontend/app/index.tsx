@@ -347,31 +347,6 @@ export default function HomeScreen() {
           <Ionicons name="chevron-forward" size={24} color="#3B82F6" />
         </TouchableOpacity>
 
-        {/* Store Card - NEW */}
-        <TouchableOpacity
-          style={[styles.weatherProCard, { backgroundColor: '#EC4899' + '15', borderColor: '#EC4899' }]}
-          onPress={() => router.push('/store')}
-          activeOpacity={0.8}
-        >
-          <View style={[styles.workoutIcon, { backgroundColor: '#EC4899' + '25' }]}>
-            <Ionicons name="storefront-outline" size={32} color="#EC4899" />
-          </View>
-          <View style={styles.workoutText}>
-            <View style={styles.proTitleRow}>
-              <Text style={[styles.workoutTitle, { color: theme.primary }]}>
-                {language === 'it' ? 'Store - Planner PDF' : 'Store - PDF Planners'}
-              </Text>
-              <View style={[styles.proBadge, { backgroundColor: '#EC4899' }]}>
-                <Text style={[styles.proBadgeText, { color: '#fff' }]}>€0.99</Text>
-              </View>
-            </View>
-            <Text style={[styles.workoutDescription, { color: theme.primary + '70' }]}>
-              {language === 'it' ? '26 planner workout in 3 lingue' : '26 workout planners in 3 languages'}
-            </Text>
-          </View>
-          <Ionicons name="chevron-forward" size={24} color="#EC4899" />
-        </TouchableOpacity>
-
         {/* Running Stats Card - NEW */}
         <TouchableOpacity
           style={[styles.weatherProCard, { backgroundColor: '#FFD700' + '15', borderColor: '#FFD700' }]}
